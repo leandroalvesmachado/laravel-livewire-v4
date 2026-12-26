@@ -1,6 +1,9 @@
 <?php
 
 return [
+    'aula' => [
+        'title' => 'Criando componentes genéricos reutilizáveis do jeito certo'
+    ],
 
     /*
     |---------------------------------------------------------------------------
