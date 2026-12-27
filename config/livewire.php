@@ -2,7 +2,7 @@
 
 return [
     'aula' => [
-        'title' => 'Pages, Components e Namespaces do Jeito Certo'
+        'title' => 'Separando Classe, Blade, Css e JS'
     ],
 
     /*
