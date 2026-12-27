@@ -2,7 +2,7 @@
 
 return [
     'aula' => [
-        'title' => 'Criando componentes genéricos reutilizáveis do jeito certo'
+        'title' => 'Pages, Components e Namespaces do Jeito Certo'
     ],
 
     /*
